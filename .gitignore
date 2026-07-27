@@ -1,0 +1,16 @@
+# The filled-in company layer. Your senders, your seat definitions, your escalation routing.
+# Only the .TEMPLATE version is tracked.
+reference/roster.md
+
+# Real replies contain real people's names, addresses, and things they said in confidence,
+# including removal requests. None of it belongs in a public repo.
+cases/
+replies/
+*.eml
+*.csv
+*.local.md
+notes.md
+
+.DS_Store
+__pycache__/
+.venv/
